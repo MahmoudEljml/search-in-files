@@ -20,9 +20,9 @@ export default defineConfig({
       },
 
       manifest: {
-        name: "loan-calculator",
-        short_name: "قسطلي",
-        description: "loan-calculator",
+        name: "excel-get",
+        short_name: "ExcelGet",
+        description: "excel-get",
         theme_color: "#000000",
         background_color: "#ffffff", // إضافة هذا السطر مهمة لبعض الهواتف أثناء تحميل التطبيق
         display: "standalone", // تضمن ظهور التطبيق بدون شريط المتصفح كأنه تطبيق موبايل أصيل
@@ -34,7 +34,7 @@ export default defineConfig({
         cleanupOutdatedCaches: true,
         clientsClaim: true,
         skipWaiting: true,
-        cacheId: `loan-calculator-${pkg.version}`,
+        cacheId: `excel-get-${pkg.version}`,
         // تفعيل تتبع التحليلات في وضع الأوفلاين
         offlineGoogleAnalytics: true,
       },

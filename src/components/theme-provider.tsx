@@ -18,7 +18,7 @@ type ThemeContextValue = {
 
 const ThemeContext = createContext<ThemeContextValue | null>(null)
 
-const STORAGE_KEY = "loan-calculator-theme"
+const STORAGE_KEY = "excel-get-theme"
 
 function systemPrefersDark() {
   return window.matchMedia("(prefers-color-scheme: dark)").matches
